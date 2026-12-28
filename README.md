@@ -246,7 +246,7 @@ Qué busca resolver cada decisión del flujo, frente a una cadena de correos:
 
 ## Autor
 
-**Martín Zapana Berrospi** — Estudiante de Ingeniería de Sistemas (9no ciclo) y Bachiller
+**Martín Zapana Berrospi** — Estudiante de Ingeniería de Sistemas y Bachiller
 en Ciencias con mención en Matemática, Universidad Nacional de Ingeniería (UNI).
 
 [Portafolio](https://www.martinzapana.com) · [LinkedIn](https://www.linkedin.com/in/martin-eduardo-zapana-berrospi/) · [GitHub](https://github.com/MartinZapanaBerrospi)
